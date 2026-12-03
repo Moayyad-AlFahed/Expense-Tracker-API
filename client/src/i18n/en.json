@@ -1,0 +1,213 @@
+{
+  "appName": "Liquid Glass Expense Tracker",
+  "appTagline": "Wealth and cash-flow clarity",
+  "nav": {
+    "section": "Financial control",
+    "dashboard": "Smart dashboard",
+    "expenses": "Transaction ledger",
+    "categories": "Categories",
+    "budgets": "Budget & analytics",
+    "reports": "Lifetime reports",
+    "profile": "Reports & settings"
+  },
+  "shell": {
+    "sync": "Encrypted sync",
+    "toolbar": "Toolbar"
+  },
+  "health": {
+    "ok": "All systems operational",
+    "degraded": "Service degraded",
+    "offline": "API unreachable",
+    "checking": "Checking status…",
+    "database": "Database",
+    "database_unreachable": "Database unreachable.",
+    "database_cannot_connect": "Cannot open database connection."
+  },
+  "actions": {
+    "signOut": "Sign out",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "register": "Register",
+    "creating": "Creating…",
+    "save": "Save",
+    "saveChanges": "Save changes",
+    "saving": "Saving…",
+    "delete": "Delete",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "add": "Add",
+    "previous": "Previous",
+    "next": "Next",
+    "saveExpense": "Save expense",
+    "saveBudget": "Save budget",
+    "confirmDelete": "Yes, delete",
+    "deleting": "Deleting…"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "amountMin": "Enter an amount greater than zero.",
+    "formIncomplete": "Please complete all required fields below."
+  },
+  "confirm": {
+    "deleteTitle": "Confirm deletion",
+    "message": "Are you sure?",
+    "deleteExpense": "Delete this expense ({{amount}} · {{category}} · {{date}})? This cannot be undone.",
+    "deleteCategory": "Delete category “{{name}}”? Expenses in this category block deletion.",
+    "deleteBudget": "Delete budget for {{label}} ({{month}}/{{year}}, limit {{amount}})?"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "lang": {
+    "en": "English",
+    "ar": "العربية",
+    "switch": "Switch language"
+  },
+  "password": {
+    "show": "Show password",
+    "hide": "Hide password"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "ledeLogin": "Track spending with clarity.",
+    "createAccount": "Create account",
+    "ledeRegister": "Password needs 8+ chars, upper, lower, and a digit.",
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "newHere": "New here?",
+    "createAnAccount": "Create an account",
+    "alreadyHave": "Already have an account?",
+    "loginFailed": "Login failed",
+    "registerFailed": "Registration failed"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Update account details and password.",
+    "currentPassword": "Current password (required to change password)",
+    "newPassword": "New password",
+    "updated": "Profile updated.",
+    "updateFailed": "Update failed"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "thisMonth": "This month",
+    "dailyAverage": "Daily average",
+    "lifetimeSpent": "Lifetime spent",
+    "topCategories": "Top categories this month",
+    "noSpending": "No spending recorded yet.",
+    "budgetProgress": "Budget progress",
+    "setBudgets": "Set budgets to track limits.",
+    "overall": "Overall",
+    "month": "Month",
+    "year": "Year",
+    "vsLastMonth": "Vs last month",
+    "deltaNoPrior": "No spending last month",
+    "deltaUp": "Higher than last month",
+    "deltaDown": "Lower than last month",
+    "deltaFlat": "Same as last month"
+  },
+  "reports": {
+    "title": "Lifetime reports",
+    "subtitle": "All-time spending summary and highlights.",
+    "empty": "No expenses recorded yet.",
+    "lifetimeSpent": "Lifetime spent",
+    "expenseCount": "Expenses recorded",
+    "topCategoriesAllTime": "Top categories (all time)",
+    "highestExpense": "Highest single expense",
+    "dateRange": "Activity span",
+    "firstExpense": "First expense",
+    "mostRecentExpense": "Most recent expense",
+    "monthlySection": "Selected month",
+    "lifetimeSection": "Lifetime summary",
+    "averagePerExpense": "Average per expense",
+    "exportCsv": "Export expenses",
+    "exportCsvHint": "Download CSV for a date range, or leave dates empty for all expenses.",
+    "downloadCsv": "Download CSV",
+    "exportingCsv": "Preparing export…"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "subtitle": "Newest transactions first. Use + to add or edit from the table.",
+    "addExpense": "Add expense",
+    "editExpense": "Edit expense",
+    "actions": "Actions",
+    "empty": "No expenses match your filters.",
+    "category": "Category",
+    "selectCategory": "Select…",
+    "amount": "Amount",
+    "date": "Date",
+    "description": "Description",
+    "searchPlaceholder": "Search description, category, amount, or date",
+    "filterCategory": "Filter category",
+    "allMonths": "All months",
+    "fromDate": "From",
+    "toDate": "To",
+    "invalidDateRange": "Start date must be on or before end date.",
+    "pageOf": "Page {{page}} of {{total}} ({{count}} total)"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Group expenses so reports stay meaningful.",
+    "newCategory": "New category name",
+    "loading": "Loading…",
+    "total": "Total: {{amount}}"
+  },
+  "budgets": {
+    "title": "Budgets",
+    "subtitle": "Set monthly limits per category or overall.",
+    "month": "Month",
+    "year": "Year",
+    "newBudget": "New budget",
+    "categoryOverall": "Category (empty = overall)",
+    "overall": "Overall",
+    "limitAmount": "Limit amount",
+    "status": "Status",
+    "limitMeta": "{{month}}/{{year}} · limit {{amount}}"
+  },
+  "searchPalette": {
+    "title": "Search expenses",
+    "placeholder": "Description, category, amount, or date…",
+    "hint": "Type to search your ledger.",
+    "noResults": "No matching expenses.",
+    "openShortcut": "Search expenses"
+  },
+  "common": {
+    "loading": "Loading…"
+  },
+  "errors": {
+    "database_timeout": "The database did not respond in time. Start SQL Server (SQLEXPRESS) and try again.",
+    "database_unavailable": "The database is not available. Run migrations on the API: dotnet ef database update.",
+    "database_login_failed": "The API cannot log in to SQL Server. Check appsettings connection string.",
+    "database_error": "A database error occurred. Try again later.",
+    "server_error": "Something went wrong on the server. Try again later.",
+    "invalid_credentials": "Invalid username or password.",
+    "network": "Cannot reach the API. Ensure the backend is running.",
+    "session_expired": "Your session expired. Please sign in again.",
+    "unauthorized": "You are not signed in or do not have access.",
+    "unknown": "Something went wrong. Please try again.",
+    "api": {
+      "invalid_refresh_token": "Invalid refresh token. Sign in again.",
+      "category_not_found": "Category not found.",
+      "category_has_expenses": "Cannot delete a category that still has expenses.",
+      "current_password_required": "Enter your current password to set a new one.",
+      "month_range": "Month must be between 1 and 12.",
+      "month_filter_range": "Month filter must be between 0 and 12.",
+      "budget_period_exists": "A budget for this period already exists.",
+      "validation_failed": "Some fields are invalid. Check the form and try again."
+    },
+    "identity": {
+      "duplicate_username": "That username is already taken.",
+      "duplicate_email": "That email is already registered.",
+      "password_too_short": "Password must be at least 8 characters.",
+      "password_requires_upper": "Password must include an uppercase letter.",
+      "password_requires_lower": "Password must include a lowercase letter.",
+      "password_requires_digit": "Password must include a digit.",
+      "password_mismatch": "Current password is incorrect.",
+      "invalid_token": "This link or token is invalid.",
+      "default": "Account validation failed."
+    }
+  }
+}

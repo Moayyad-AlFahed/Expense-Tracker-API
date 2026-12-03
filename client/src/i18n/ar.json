@@ -1,0 +1,213 @@
+{
+  "appName": "راصد المالي",
+  "appTagline": "إدارة الثروات والسيولة",
+  "nav": {
+    "section": "منظومة التحكم المالية",
+    "dashboard": "لوحة القيادة الذكية",
+    "expenses": "سجل الحركات المالية",
+    "categories": "التصنيفات",
+    "budgets": "الموازنة والتحليلات",
+    "reports": "تقارير الإجمالي",
+    "profile": "التقارير والإعدادات"
+  },
+  "shell": {
+    "sync": "المزامنة مشفرة",
+    "toolbar": "شريط الأدوات"
+  },
+  "health": {
+    "ok": "كل الأنظمة تعمل",
+    "degraded": "تعطل في الخدمة",
+    "offline": "تعذّر الوصول إلى الواجهة",
+    "checking": "جارٍ التحقق…",
+    "database": "قاعدة البيانات",
+    "database_unreachable": "تعذّر الوصول إلى قاعدة البيانات.",
+    "database_cannot_connect": "تعذّر فتح الاتصال بقاعدة البيانات."
+  },
+  "actions": {
+    "signOut": "تسجيل الخروج",
+    "signIn": "تسجيل الدخول",
+    "signingIn": "جارٍ تسجيل الدخول…",
+    "register": "إنشاء حساب",
+    "creating": "جارٍ الإنشاء…",
+    "save": "حفظ",
+    "saveChanges": "حفظ التغييرات",
+    "saving": "جارٍ الحفظ…",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "cancel": "إلغاء",
+    "add": "إضافة",
+    "previous": "السابق",
+    "next": "التالي",
+    "saveExpense": "حفظ المصروف",
+    "saveBudget": "حفظ الميزانية",
+    "confirmDelete": "نعم، احذف",
+    "deleting": "جارٍ الحذف…"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب.",
+    "amountMin": "أدخل مبلغاً أكبر من صفر.",
+    "formIncomplete": "يرجى إكمال جميع الحقول المطلوبة أدناه."
+  },
+  "confirm": {
+    "deleteTitle": "تأكيد الحذف",
+    "message": "هل أنت متأكد؟",
+    "deleteExpense": "حذف هذا المصروف ({{amount}} · {{category}} · {{date}})؟ لا يمكن التراجع.",
+    "deleteCategory": "حذف التصنيف «{{name}}»؟ إن وُجدت مصروفات مرتبطة فلن يُحذف.",
+    "deleteBudget": "حذف ميزانية {{label}} ({{month}}/{{year}}، حد {{amount}})؟"
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "toggle": "تبديل السمة"
+  },
+  "lang": {
+    "en": "English",
+    "ar": "العربية",
+    "switch": "تغيير اللغة"
+  },
+  "password": {
+    "show": "إظهار كلمة المرور",
+    "hide": "إخفاء كلمة المرور"
+  },
+  "auth": {
+    "welcomeBack": "أهلاً بعودتك",
+    "ledeLogin": "تابع مصروفاتك بوضوح.",
+    "createAccount": "إنشاء حساب",
+    "ledeRegister": "كلمة المرور: 8 أحرف على الأقل، حرف كبير وصغير ورقم.",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "email": "البريد الإلكتروني",
+    "newHere": "جديد هنا؟",
+    "createAnAccount": "أنشئ حساباً",
+    "alreadyHave": "لديك حساب؟",
+    "loginFailed": "فشل تسجيل الدخول",
+    "registerFailed": "فشل إنشاء الحساب"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "subtitle": "حدّث بيانات الحساب وكلمة المرور.",
+    "currentPassword": "كلمة المرور الحالية (مطلوبة لتغيير كلمة المرور)",
+    "newPassword": "كلمة المرور الجديدة",
+    "updated": "تم تحديث الملف.",
+    "updateFailed": "فشل التحديث"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "thisMonth": "هذا الشهر",
+    "dailyAverage": "المتوسط اليومي",
+    "lifetimeSpent": "إجمالي الإنفاق",
+    "topCategories": "أعلى التصنيفات هذا الشهر",
+    "noSpending": "لا مصروفات مسجلة بعد.",
+    "budgetProgress": "تقدم الميزانية",
+    "setBudgets": "حدد ميزانيات لتتبع الحدود.",
+    "overall": "إجمالي",
+    "month": "الشهر",
+    "year": "السنة",
+    "vsLastMonth": "مقارنة بالشهر السابق",
+    "deltaNoPrior": "لا إنفاق في الشهر السابق",
+    "deltaUp": "أعلى من الشهر السابق",
+    "deltaDown": "أقل من الشهر السابق",
+    "deltaFlat": "مثل الشهر السابق"
+  },
+  "reports": {
+    "title": "تقارير الإجمالي",
+    "subtitle": "ملخص الإنفاق على مدى الحياة وأبرز الأرقام.",
+    "empty": "لا مصروفات مسجلة بعد.",
+    "lifetimeSpent": "إجمالي الإنفاق",
+    "expenseCount": "عدد المصروفات",
+    "topCategoriesAllTime": "أعلى التصنيفات (كل الوقت)",
+    "highestExpense": "أعلى مصروف مفرد",
+    "dateRange": "فترة النشاط",
+    "firstExpense": "أول مصروف",
+    "mostRecentExpense": "أحدث مصروف",
+    "monthlySection": "الشهر المحدد",
+    "lifetimeSection": "ملخص الإجمالي",
+    "averagePerExpense": "متوسط المصروف الواحد",
+    "exportCsv": "تصدير المصروفات",
+    "exportCsvHint": "حمّل ملف CSV لنطاق تاريخ، أو اترك التواريخ فارغة لتصدير الكل.",
+    "downloadCsv": "تحميل CSV",
+    "exportingCsv": "جارٍ تجهيز التصدير…"
+  },
+  "expenses": {
+    "title": "المصروفات",
+    "subtitle": "أحدث الحركات أولاً. استخدم + للإضافة أو التعديل من الجدول.",
+    "addExpense": "إضافة مصروف",
+    "editExpense": "تعديل مصروف",
+    "actions": "إجراءات",
+    "empty": "لا توجد مصروفات تطابق التصفية.",
+    "category": "التصنيف",
+    "selectCategory": "اختر…",
+    "amount": "المبلغ",
+    "date": "التاريخ",
+    "description": "الوصف",
+    "searchPlaceholder": "بحث في الوصف أو التصنيف أو المبلغ أو التاريخ",
+    "filterCategory": "تصفية التصنيف",
+    "allMonths": "كل الأشهر",
+    "fromDate": "من",
+    "toDate": "إلى",
+    "invalidDateRange": "يجب أن يكون تاريخ البداية في أو قبل تاريخ النهاية.",
+    "pageOf": "صفحة {{page}} من {{total}} ({{count}} إجمالي)"
+  },
+  "categories": {
+    "title": "التصنيفات",
+    "subtitle": "جمّع المصروفات لتحليل أوضح.",
+    "newCategory": "اسم تصنيف جديد",
+    "loading": "جارٍ التحميل…",
+    "total": "الإجمالي: {{amount}}"
+  },
+  "budgets": {
+    "title": "الميزانيات",
+    "subtitle": "حدود شهرية لكل تصنيف أو للإجمالي.",
+    "month": "الشهر",
+    "year": "السنة",
+    "newBudget": "ميزانية جديدة",
+    "categoryOverall": "التصنيف (فارغ = إجمالي)",
+    "overall": "إجمالي",
+    "limitAmount": "حد المبلغ",
+    "status": "الحالة",
+    "limitMeta": "{{month}}/{{year}} · الحد {{amount}}"
+  },
+  "searchPalette": {
+    "title": "بحث المصروفات",
+    "placeholder": "وصف أو تصنيف أو مبلغ أو تاريخ…",
+    "hint": "اكتب للبحث في السجل.",
+    "noResults": "لا توجد مصروفات مطابقة.",
+    "openShortcut": "بحث المصروفات"
+  },
+  "common": {
+    "loading": "جارٍ التحميل…"
+  },
+  "errors": {
+    "database_timeout": "انتهت مهلة الاتصال بقاعدة البيانات. شغّل SQL Server (SQLEXPRESS) وحاول مجدداً.",
+    "database_unavailable": "قاعدة البيانات غير متاحة. نفّذ على الـ API: dotnet ef database update.",
+    "database_login_failed": "تعذّر على الخادم الدخول إلى SQL Server. راجع سلسلة الاتصال في appsettings.",
+    "database_error": "حدث خطأ في قاعدة البيانات. حاول لاحقاً.",
+    "server_error": "حدث خطأ في الخادم. حاول لاحقاً.",
+    "invalid_credentials": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+    "network": "تعذّر الاتصال بالخادم. تأكد أن الـ API يعمل.",
+    "session_expired": "انتهت جلستك. سجّل الدخول مجدداً.",
+    "unauthorized": "لم تسجّل الدخول أو لا تملك صلاحية الوصول.",
+    "unknown": "حدث خطأ. حاول مرة أخرى.",
+    "api": {
+      "invalid_refresh_token": "رمز التحديث غير صالح. سجّل الدخول مجدداً.",
+      "category_not_found": "التصنيف غير موجود.",
+      "category_has_expenses": "لا يمكن حذف تصنيف ما زالت عليه مصروفات.",
+      "current_password_required": "أدخل كلمة المرور الحالية لتعيين كلمة جديدة.",
+      "month_range": "يجب أن يكون الشهر بين 1 و 12.",
+      "month_filter_range": "يجب أن يكون تصفية الشهر بين 0 و 12.",
+      "budget_period_exists": "ميزانية لهذه الفترة موجودة مسبقاً.",
+      "validation_failed": "بعض الحقول غير صالحة. راجع النموذج وحاول مجدداً."
+    },
+    "identity": {
+      "duplicate_username": "اسم المستخدم مستخدم بالفعل.",
+      "duplicate_email": "البريد الإلكتروني مسجّل بالفعل.",
+      "password_too_short": "كلمة المرور يجب أن تكون 8 أحرف على الأقل.",
+      "password_requires_upper": "كلمة المرور يجب أن تحتوي على حرف كبير.",
+      "password_requires_lower": "كلمة المرور يجب أن تحتوي على حرف صغير.",
+      "password_requires_digit": "كلمة المرور يجب أن تحتوي على رقم.",
+      "password_mismatch": "كلمة المرور الحالية غير صحيحة.",
+      "invalid_token": "الرابط أو الرمز غير صالح.",
+      "default": "فشل التحقق من الحساب."
+    }
+  }
+}

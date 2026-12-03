@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <MSBuildProjectExtensionsPath>$(MSBuildProjectDirectory)\artifacts\obj\</MSBuildProjectExtensionsPath>
+    <BaseOutputPath>artifacts\bin\</BaseOutputPath>
+    <BaseIntermediateOutputPath>artifacts\obj\</BaseIntermediateOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts/**;obj/**;bin/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>
